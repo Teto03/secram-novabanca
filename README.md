@@ -42,3 +42,7 @@ Cross-cutting: the four-month CISO vacancy raises the likelihood of almost every
 - NovaBanca S.p.A. is fictional; no real organization or data is involved.
 - SecRAM 2.0 is a SESAR methodology: this repository only applies it and links to the official documentation, it does not redistribute it.
 - Individual project.
+
+## License
+
+Copyright (C) 2026 Francesco Bianchi. This work is released under [CC BY-SA 4.0](LICENSE): you may share and adapt it, even commercially, as long as you give credit and release your adaptations under the same license.
